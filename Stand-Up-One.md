@@ -24,3 +24,7 @@ The first prototyping process involved first considering what outcomes we wanted
 [View Flow Here](https://miro.com/app/board/uXjVMjqFCRw=/?share_link_id=593565100728)
 ### Initial Interface Sketches
 ![phish](https://github.com/UQdeco3500/GonePhishing/assets/141209207/e943a1b4-3f3e-4a11-bda0-aa629f18063c)
+
+# Future Plan
+* We plan to use a combination of growing-in-fidelity prototypes to plan and develop our platform as the design process progresses. We initially started with low-fidelity paper and digital sketches of possible designs for the interface and once settled on the base design, we created digital wireframes and an interaction flow diagram via Miro Board. To prototype the MVP interactions of our platform, we aim to utilise Figma to create an interactive model of our platform that can be tested with our target users prior to coding the final platform.
+* We plan to implement a functional prototype of our design through creating a website (add more detail)
