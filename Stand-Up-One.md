@@ -3,7 +3,8 @@
 
 # User Research
 * [Phishing Knowledge Quiz](https://take.quiz-maker.com/Q3XBD6OK8)
-
+* Phishing scams reported by users (via a facebook page)
+![phishing-facebook](https://github.com/UQdeco3500/GonePhishing/assets/141209207/ebaf3451-7271-4c42-9561-cd35cbdf6909)
 
 # Phishing Research
 Extra research into existing phishing training resources online:
