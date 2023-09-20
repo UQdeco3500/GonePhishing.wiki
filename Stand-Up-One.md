@@ -45,6 +45,7 @@ The first prototyping process involved first considering what outcomes we wanted
 * Users can take on the role of either a phishing attacker or a defender.
 * The game should teach users about common phishing tactics and how to recognize them. (focussing on angler phishing and spear phishing)
 * Provide a scoring system and rewards for users who successfully defend against phishing attempts or identify phishing emails. Also adds to their account level to track their overall knowledge level and progress
+* Ability to send emails through seperate email account and link it to website and update page saying you got phished or not
 
 ### Educational Content:
 * Include comprehensive educational content about phishing. This can include videos, and infographics and general tips as these are researched to be the most easily digestible and most interactive. 
