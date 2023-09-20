@@ -35,34 +35,34 @@ The first prototyping process involved first considering what outcomes we wanted
 ![phish](https://github.com/UQdeco3500/GonePhishing/assets/141209207/e943a1b4-3f3e-4a11-bda0-aa629f18063c)
 
 ## Key Possible Features / Potential Web Pages:
-Homepage:
+### Homepage:
 * An eye-catching and user-friendly interface - access to all main webpages from here (using navbar or something similar)
 * A brief introduction to the purpose of the website.
 * A call to action encouraging users to get started.
 
-Phishing Game:
+### Phishing Game:
 * Develop an interactive phishing simulation game where users can 1v1 or play with/against multiple people.
 * Users can take on the role of either a phishing attacker or a defender.
 * The game should teach users about common phishing tactics and how to recognize them. (focussing on angler phishing and spear phishing)
 * Provide a scoring system and rewards for users who successfully defend against phishing attempts or identify phishing emails. Also adds to their account level to track their overall knowledge level and progress
 
-Educational Content:
+### Educational Content:
 * Include comprehensive educational content about phishing. This can include videos, and infographics and general tips as these are researched to be the most easily digestible and most interactive. 
 * Explain what phishing is, how it works, and why it's a significant threat.
 * Describe common phishing techniques, such as email phishing, spear phishing and angler phishing
 * Provide real-world examples of phishing attacks and their consequences.
 * Offer tips and best practices for recognizing and avoiding phishing attempts.
 
-Interactive Quizzes and Challenges:
+### Interactive Quizzes and Challenges:
 * Create quizzes that test users' knowledge about phishing.
 * Challenge users to identify phishing emails or websites in a safe environment.
 * Provide immediate feedback and explanations for correct and incorrect answers.
 
-User Accounts:
+### User Accounts:
 * Allow users to create accounts to track their progress, scores, and achievements.
 * Implement THE TANK
 
-# Website Language breakdown
+# Website Language Breakdown
 * HTML for webpages
 * CSS for layout and design
 * JavaScript for fancy functionality
