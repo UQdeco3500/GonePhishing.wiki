@@ -11,6 +11,7 @@ Extra research into existing phishing training resources online:
 * [Detecting Phishing Emails](https://logrhythm.com/blog/detecting-a-phishing-email/)
 * [Recognising Phishing](https://security.it.utah.edu/cam/2022/phishing.php)
 * [Microsoft's Phishing Simulation Training](https://learn.microsoft.com/en-au/microsoft-365/security/office-365-security/attack-simulation-training-simulations?view=o365-worldwide)
+Overall, our research into phishing found that online social media sites such as LinkedIn and Facebook are some of the most common companies that phishers imitate.  
 
 # Prototyping Process
 ## Low-Fidelity Prototype:
