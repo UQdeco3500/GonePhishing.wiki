@@ -12,7 +12,6 @@ Extra research into existing phishing training resources online:
 * [Detecting Phishing Emails](https://logrhythm.com/blog/detecting-a-phishing-email/)
 * [Recognising Phishing](https://security.it.utah.edu/cam/2022/phishing.php)
 * [Microsoft's Phishing Simulation Training](https://learn.microsoft.com/en-au/microsoft-365/security/office-365-security/attack-simulation-training-simulations?view=o365-worldwide)
-
 Phishing Research Blurb:
 Millennials and Gen Z are the most susceptible to being phished (~25%) which is the highest group. In 2021, 3.2 billion phish attempts through emails were 'detected', of these 200 million were automatically detected by Google and removed.
 Overall, our research into phishing found that online social media sites such as LinkedIn (~50%) and Facebook(~25%) are some of the most common companies that phishers imitate. Phishing attempts regarding Linkedin, target users who have recently updated their job status and send emails pretending to be the boss asking for personal information and such. 
