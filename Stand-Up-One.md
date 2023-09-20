@@ -7,6 +7,9 @@
 * Phishing scams reported by users (via a facebook page)
 * ![phishing-facebook](https://github.com/UQdeco3500/GonePhishing/assets/141209207/ebaf3451-7271-4c42-9561-cd35cbdf6909)
 
+User Research Blurb:
+Research into similar apps have been conducted to identify how users interact with and engage already in this space. One exsiting solution that can be researched in Duolingo and its interaction with users learning new content. The avg user spends ~15 minutes per day on Duolingo and engages with the app. Furthermore from research it was found that the best time to learn and retain information is to learn the content in the evening, sleep  through the night and review the content in the morning. Compared to other scheduling approaches, this approaches sees user retain more information. Further to this consist daily use increases information retained.
+
 # Phishing Research
 Extra research into existing phishing training resources online:
 * [Detecting Phishing Emails](https://logrhythm.com/blog/detecting-a-phishing-email/)
