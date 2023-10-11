@@ -16,7 +16,11 @@ The Figma prototype can be found [here](https://www.figma.com/file/e4rVgKk9Og69b
 ### Prototype Creation Process
 In creating the high fidelity prototype of our website via Figma, the initial User Flow Template from the 1st project Stand Up was used as a foundation for the design and functionalities of the site. The team had to then collectively decide on the MVP of the interactions within the site to be prototyped within Figma for user testing prior to spending copious amounts of time and effort on coding the final website without being sure of the target users' needs and experience regarding our concept. The chosen MVP was decided to be the 'Phishing' and 'Learning' sections of the website and hence, were the parts most developed within the high fidelity prototype.
 
-In addition, regarding the interface and interaction design of the website through Figma, very consistent branding elements such as fonts, logos and icons, colour schemes, and layouts were used to create an organised, visually appealing, and coherent website design. The use of the colours and cool shades of white, blue, and gray, really captured the oceanic theme and 'Phish' and 'Fish' play on words within our concept, giving the site a playful and engaging outlook.  
+In addition, regarding the interface and interaction design of the website through Figma, very consistent branding elements such as fonts, logos and icons, colour schemes, and layouts were used to create an organised, visually appealing, and coherent website design. The use of the colours and cool shades of white, blue, and gray, really captured the oceanic theme and 'Phish' and 'Fish' play on words within our concept, giving the site a playful and engaging outlook.
+
+### Website Creation
+For the website creation, our team chose to make a HTML, CSS and JavaScript website to simulate how our application will function. Based off the designs of the Figma prototype, the website matched the colour theme and is being adapted alongside the prototype with results from user testing. Currently, there is a login page, a page for sending phishes to specific locations, and a small quiz on education about phishing. 
+A home page, extra learning modules and leaderboards are planning to be added, as well as more locations and a minigame for 'catching' phishes from locations if time permits.
 
 ### Learning goals from previous prototype:
 * Efficiency of interactions on our U.I and whether the design is engaging to use
