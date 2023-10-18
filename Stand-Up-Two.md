@@ -35,16 +35,16 @@ You can find the full excel document [here](https://1drv.ms/x/s!AqAd0Kv1AQpzgu8U
 
 Reflecting on these usability tests, there was a clear confusion with the lasts task 5 and 6. As a result, the usability testing rated alot lower. As this is the first usability testing round done with the high fidelity prototype, the team will have to ideate through different designs to create a more seamless UI - especially within the 'phishing' sections.
 
-### Website Functionality/Testing:
+## Website Functionality/Testing:
 * Functionality for email sending and receiving has been tested and implemented separately (needs to be added to main webpages)
 * Database setup and main website server setup in progress
 * Learn page coding functionality and quiz
 * Quiz testing and user score client side (score needs to be sent server side after quiz completion and linked to user)
 * Further implementation, functionality and design improvements are the next step for website dev team members
 
-### Key Learnings:
+## Key Learnings:
 * The team must iterate through other ways users can send Phishes and what that may look like on the UI
 * Not to have the most difficult tasks at the end of a usability test as this could have the possibility to skew your data. 
 
-### Future Plans:
+## Future Plans:
 Following the user testing results and key learnings, it has been planned that for future development of the project, the Figma prototype (particularly the 'Phishing' section) will need to be updated in accordance with the user feedback collated in order to ensure our concept and design accurately meet users' needs  and expectations.
