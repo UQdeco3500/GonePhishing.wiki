@@ -1,4 +1,4 @@
-## The Current Design
+## The Current Design (since Stand-Up Two)
 A multi-user and location-specific experience for UQ students on campus to educate themselves on phishing. An application that gamifies and socializes phishing scams to raise awareness and educate students on phishing attempts so that they can individually and effectively identify phishing scams.
 
 ## Prototype 2 process
@@ -11,11 +11,18 @@ Link to figma prototype 2 [here](https://www.figma.com/file/zTNVmJkiFgMGuKVbmSlu
 
 ## Usability Testing
 
+Usability testing was conducted in order to evaluate the solution and explore the different possibilities within the problem area defined. The team conducted several Think-Aloud protocol and supplementary follow-up interviews to gain qualitative insights into the users experiences that could not be reached from the Think-Alouds alone. Additionally, usability tests were conducted using the System Usability Scale (SUS) to evaluate overall user experience in a quantitative manner. This usability test included 8 tasks that covered the core functionality of the interface for the participants to complete. 
+
 <img width="800" alt="image" src="https://github.com/UQdeco3500/GonePhishing/assets/88116501/c010a2a5-5898-4621-97c9-48b05594da59">
 
-Lin to usability testing can be found [here](https://onedrive.live.com/edit.aspx?resid=730A01F5ABD01DA0!47087&cid=730a01f5abd01da0&authkey=!ACmB2pc7x4-lQZg&CT=1697589323867&OR=ItemsView). Note that this shows both Prototype 1 and Prototype 2 Usability Testing.
+Link to usability testing can be found [here](https://onedrive.live.com/edit.aspx?resid=730A01F5ABD01DA0!47087&cid=730a01f5abd01da0&authkey=!ACmB2pc7x4-lQZg&CT=1697589323867&OR=ItemsView). Note that this shows both Prototype 1 and Prototype 2 Usability Testing.
 
-<img width="800" alt="image" src="https://github.com/UQdeco3500/GonePhishing/assets/88116501/ebd45748-6d61-418b-9eae-730bb9a2d0e3">
+Reflecting on the usability testing for prototype 2, there was a clear improvement of overall SUS scores. The UI had an average score of 'good' and most tasks were completed by the users. The bottom navigation bar became a main factor for this improvement as it allowed for a greater visibility of system status. The 'pond' pages were clearer but users did tend to not completely understand the overall application in terms of the individual learning and the location-specific 'ponds'. This could have been due to the fact that the moderator did not explain the application first, however, there is more work to be done to clarify, condense and finalise the overall application. 
 
+## Website Functionality and Testing
 
+## Future Directions
+Although this iteration concludes the project, there is always still more research and iteration that could be done to provide a better application to further increase the awareness surrounding phishing attempts. 
+* Understand how to better use collaborating in the creation of phishing attempts with multiple users as a ‘team’ and at the same time.
+* To introduce other forms of phishing, like mobile, social apps, etc, rather than just emails.
 
