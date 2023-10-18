@@ -18,7 +18,7 @@ Sophie Atkinson​ - Qualitative and Quantitative Research Leader, Usability Tes
 
 Luke Cronin​ - In charge of email Phishing Functionality and Kickstater Video
 
-Georgie Lubberink​ - Overall oversight of Website Functionality, 
+Georgie Lubberink​ - Overall oversight of Website Functionality
 
 Shideh Shasti​ - UX Designer and Exhibition Logistics
 
