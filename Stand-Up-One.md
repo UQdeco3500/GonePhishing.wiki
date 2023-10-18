@@ -2,8 +2,8 @@
 * Aims to educate the users (targeted at young adults) about online phishing through the gamification of learning and exposure. We want to create a unique, fun experience where users can learn how to better identify and be protected against online phishes.
 
 # User Research
-* [Qualitative Data (Core Values and Phishing Research)](https://1drv.ms/w/s!AqAd0Kv1AQpzgu8ITVXSQAfvyX-Ahw?e=EvbkIv)
-* [Phishing Knowledge Quiz](https://take.quiz-maker.com/Q3XBD6OK8)
+* [Qualitative Data (Core Values, Phishing research, Research Articles, Gamification and other Qualitative Research)](https://1drv.ms/w/s!AqAd0Kv1AQpzgu8ITVXSQAfvyX-Ahw?e=EvbkIv)
+* [Phishing Knowledge Quiz](https://take.quiz-maker.com/Q3XBD6OK8) - the data can also be found in the above miro.
 * Phishing scams reported by users (via a facebook page)
 * ![phishing-facebook](https://github.com/UQdeco3500/GonePhishing/assets/141209207/ebaf3451-7271-4c42-9561-cd35cbdf6909)
 
