@@ -12,13 +12,13 @@ How did we tackle the problem? Use images and extended captions to explain the d
 
 ## Roles and Responsibilities
 
-Hayden Padget​ - Team Leader and in charge of 'Pond' Functionality
+Hayden Padget​ - Team Leader and in charge of Learning Functionality
 
 Sophie Atkinson​ - Qualitative and Quantitative Research Leader, Usability Testing and Documentation
 
 Luke Cronin​ - In charge of email Phishing Functionality and Kickstater Video
 
-Georgie Lubberink​ - Overall oversight of Website Functionality
+Georgie Lubberink​ - Overall oversight of Website Functionality and in charge of 'Pond' functionality
 
 Shideh Shasti​ - UX Designer and Exhibition Logistics
 
