@@ -26,6 +26,8 @@ Reflecting on the usability testing for prototype 2, there was a clear improveme
 
 You can find the final Evaluation Prototype Testing Session Plan [here](https://onedrive.live.com/edit.aspx?resid=730A01F5ABD01DA0!47089&cid=730a01f5abd01da0&authkey=!ACmB2pc7x4-lQZg&CT=1697596822529&OR=ItemsView)
 
+In our final evaluation of prototype, we not only wanted investigate whether our product had functionality, but also what users percieved how social and mobile it is. We also wanted to investigate whether they thought the product would be successful in the education of UQ students on phishing. Although this evaluation and results were beneficial, the team understood that the overall problem and project is constantly evolving and therefore there is no 'real' end solution to the problem space. As a result, the teams aim was to create an application that had the ability to further research the problem domain. 
+
 ### Testing Results
 
 
