@@ -77,7 +77,7 @@ Time was a big limitation on this project. With little time after deciding our c
 
 Hayden Padget​ - Team Leader and in charge of 'Learning page' Functionality
 
-Sophie Atkinson​ - Qualitative and Quantitative Research Leader, Usability Testing and Documentator
+Sophie Atkinson​ - Qualitative and Quantitative Research, Usability Testing and Documentator
 
 Luke Cronin​ - Videographer and in charge of 'Email Phishing' Functionality
 
