@@ -4,7 +4,10 @@
 
 ## Prototype
 
-## Overall Summary
+## Design Process
+How did we tackle the problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and rleevant theory
+
+## Overall Project Summary
 
 ### Starting Problem Domain
 The ‘Gone Phishin’ team used the following problem domain as a base to further research, develop and prototype our product:
@@ -27,8 +30,27 @@ _A gamified, multi-user, location-specific and social experience for UQ students
 
 ## Final Design Guidelines
 
-## Process
-How did we tackle the problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and rleevant theory
+Based on research throughout the projects course, the following design guidelines were created to form the foundation of our application:
+
+_Gamification_
+* Research shows it can increase user retention of knowledge (Scacchi, 2023) 
+* It also allows for **social** competition
+
+_Competition_
+* User interviews suggested that seeing what other team members or users are doing improves motivation for the user to do the work or use the application.
+* E.g. User interviews show that software’s like google docs and OneDrive are used often as team members can see what other users are doing and therefore make a judgement on what they should do 
+
+_Mobility and location-specificity_
+* Research shows that location-specific apps drive users to be social
+* Location-specific apps can create **social spaces** within the environment of users
+* E.g. Pokemon Go’s success was a huge research feature in this (Ku & Shang & Li, 2021)
+
+_Familiarity_
+* Research shows that users find applications easier to use when they have familiar features
+* E.g. Users preferred Google Docs because its familiarity and therefore ease of use
+* The application must use concepts, layouts and interactions from other industry standard applications to improve usability
+
+
 
 ## Roles and Responsibilities
 
