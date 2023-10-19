@@ -1,11 +1,10 @@
 # Design Proposal: How To Catch A Phish
 
-## Conference poster & Promotional Material
-
-## Prototype
-
 ## Design Process
-How did we tackle the problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and rleevant theory
+
+The team’s design process based itself in an agile framework with the combination of the location framework.  In line with the 2-week stand-ups, our team used an agile methodology where constant iteration was encouraged within a timely manor. Every two weeks, goals were set for individual roles, and every week we had a discussion surrounding the progress of that job and if there were any questions or changes within the concept development. After the 2 weeks, the team reflected on our concept aims to further produce the next round of jobs. Note that throughout the whole process, research was conducted and constantly changing our design guidelines. 
+
+GRAPH HERE
 
 ## Overall Project Summary
 
@@ -17,16 +16,16 @@ _Educating and creating a greater awareness and understanding around online phis
 By starting at this point, the team researched the opportunities within this problem domain to determine our intended audience, design guidelines, key features and the overall concept and what we want to produce. 
 
 ### Concept Development Summary
-To understand how we created this concept, the team began by undertaking **research** to understand why this problem domain and why this opportunity. The team looked at **research papers** on phishing, conducted a **digital ethnographic** and researched **existing solutions** within the ‘Phishing’ or ‘Online Scam’ space. The first notable finding related to **the lack of applications using social and mobile design techniques** – this gave us a chance to further research, develop and grow the problem space. Additionally, existing solutions focused on educating users on how to use an anti-phishing software platform to stop the attempts **rather than educating users on how to individually identify a phish** (Sirigineedi & Soni & Upadhyay, 2020). To continue, research advocates for educating users of what the phishing attempts look like to identify the scams rather than just telling the user the risk is there (Downs & Lanyon & Cranor, 2007). Interestingly, **larger organisations and companies **provide employees with Cyber Security awareness and Phishing prevention training due to its location-based and context-based phishing scams. The team decided that it was important for our concept to educate users within an organisation on how to identify phishes to further create greater awareness and understanding surrounding online phishing scams and, ultimately decrease users’ susceptibility to being phished. 
+To understand how we created this concept, the team began by undertaking **research** to understand why this problem domain and why this opportunity. The team looked at **research papers** on phishing, conducted a **digital ethnographic** and researched **existing solutions** within the ‘Phishing’ or ‘Online Scam’ space. The first notable finding related to **the lack of applications using social and mobile design techniques** – this gave us a chance to further research, develop and grow the problem space. Additionally, existing solutions focused on educating users on how to use an anti-phishing software platform to stop the attempts **rather than educating users on how to individually identify a phish** (Sirigineedi & Soni & Upadhyay, 2020). To continue, research advocates for educating users of what the phishing attempts look like to identify the scams rather than just telling the user the risk is there (Downs & Lanyon & Cranor, 2007). Interestingly, **larger organisations and companies** provide employees with Cyber Security awareness and Phishing prevention training due to its location-based and context-based phishing scams. The team decided that it was important for our concept to educate users within an organisation on how to identify phishes to further create greater awareness and understanding surrounding online phishing scams and, ultimately decrease users’ susceptibility to being phished. 
 
 ### Target Audience
 
-After gaining a better understanding of what was important in our problem domain, the team decided to choose a target audience based on research. Importantly, research shows that young adult’s susceptibility to phishing emails decreased over time after being exposed and introduced to different phishing techniques (). On the other hand, older demographics did not have an increase in susceptibility, suggesting that increasing awareness within older demographics would be likely less effective. As a result, the team decided to focus on young adults (18-25 years old) who are actively involved in social and online spaces. More specifically, young adults apart of an institution (a university or school) to better prepare them for not only personal phishing attempt, but also organisational phishing attempts. To take it a step further, **our concept is aimed at young adults that study at the University of Queensland (UQ) and have the ability to visit the St Lucia campus**. This was done due to our want to further research and develop a social and mobile technology within our problem domain. It also meant that users could be equipped with anti-phishing methods not just for their personal gain, but also before entering the workforce and larger organisations. 
+After gaining a better understanding of what was important in our problem domain, the team decided to choose a target audience based on research. Importantly, research shows that young adult’s susceptibility to phishing emails decreased over time after being exposed and introduced to different phishing techniques (). On the other hand, older demographics did not have an increase in susceptibility, suggesting that increasing awareness within older demographics would be likely less effective. As a result, the team decided to focus on young adults (18-25 years old) who are actively involved in social and online spaces. More specifically, **our concept is aimed at young adults that study at the University of Queensland (UQ) and have the ability to visit the St Lucia campus**. This was done due to our want to further research and develop a social and mobile technology within our problem domain.
 
 ### Final Concept Statement
 We ended up with the following concept statement:
 
-_A gamified, multi-user, location-specific and social experience for UQ students on campus to educate themselves on phishing so that they can individually identify phishing scams._
+_A gamified, multi-user, location-specific and social experience for UQ students on campus to educate themselves on phishing so that they can individually identify phishing scams and decrease their susceptibility to being phished._
 
 ## Final Design Guidelines
 
@@ -50,18 +49,40 @@ _Familiarity_
 * E.g. Users preferred Google Docs because its familiarity and therefore ease of use
 * The application must use concepts, layouts and interactions from other industry standard applications to improve usability
 
+## Final Prototype
+The final prototype was then created with the concept development, target audience, design guidelines and overall research in mind. Note that this was a constantly evolving and devloping concept so research and deisgn guidelines were forming while creating a functional prototype. 
 
+LINK HERE
+
+## Conference Poster & Promotional Material
+
+LINK HERE
+
+Exhibition Pamphlet:
+
+Exhibition Poster:
+
+Project Video:
+
+Exibition Photo:
+
+## Future Directions
+Time was a big limitation on this project. With little time after deciding our concept to researching further, research was stopped towards the end of the project to focus on other things like documentation and exhibition materials. As a result, the evaluation of prototypes were conducted close to the exhibition day and therefore the prototype could not be changed to reflect the testing results. However, the team has listed the future direction for the prototype below:
+
+* Research and develop a collaborating tool in the creation of phishing attempts
+* Introduce other forms of phishing, like mobile, social apps, etc, rather than just emails. 
+* Evaluate the prototype through long-periods of time to gain a greater understanding of the applications success
 
 ## Roles and Responsibilities
 
-Hayden Padget​ - Team Leader and in charge of Learning Functionality
+Hayden Padget​ - Team Leader and in charge of 'Learning page' Functionality
 
-Sophie Atkinson​ - Qualitative and Quantitative Research Leader, Usability Testing and Documentation
+Sophie Atkinson​ - Qualitative and Quantitative Research Leader, Usability Testing and Documentator
 
-Luke Cronin​ - In charge of email Phishing Functionality and Kickstater Video
+Luke Cronin​ - Videographer and in charge of 'Email Phishing' Functionality
 
 Georgie Lubberink​ - Overall oversight of Website Functionality and in charge of 'Pond' functionality
 
-Shideh Shasti​ - UX Designer and Exhibition Logistics
+Shideh Shasti​ - UX/UI Designer and Exhibition 'vibe'
 
 ## References
