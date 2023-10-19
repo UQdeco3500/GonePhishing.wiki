@@ -2,7 +2,7 @@
 
 ## Design Process
 
-The team’s design process based itself in an agile framework with the combination of the location framework.  In line with the 2-week stand-ups, our team used an agile methodology where constant iteration was encouraged within a timely manor. Every two weeks, goals were set for individual roles, and every week we had a discussion surrounding the progress of that job and if there were any questions or changes within the concept development. After the 2 weeks, the team reflected on our concept aims to further produce the next round of jobs. Note that throughout the whole process, research was conducted and constantly changing our design guidelines. 
+The team’s design process based itself in a scaled agile framework (SAFe) with the combination of the location framework.  In line with the 2-week stand-ups, our team used an agile methodology (or SAFe due to time constraints) where constant iteration was encouraged within a timely manor. Every two weeks, goals were set for individual roles, and every week we had a discussion surrounding the progress of that job and if there were any questions or changes within the concept development. After the 2 weeks, the team reflected on our concept aims to further produce the next round of jobs. Note that throughout the whole process, research was conducted and constantly changing our design guidelines. 
 
 GRAPH HERE
 
