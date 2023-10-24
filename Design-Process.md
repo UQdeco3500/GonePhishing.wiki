@@ -2,10 +2,13 @@
 
 ## Design Process
 
-The team’s design process based itself in a scaled agile framework (SAFe) with the combination of the location framework.  In line with the 2-week stand-ups, our team used an agile methodology (or SAFe due to time constraints) where constant iteration was encouraged within a timely manor. Every two weeks, goals were set for individual roles, and every week we had a discussion surrounding the progress of that job and if there were any questions or changes within the concept development. After the 2 weeks, the team reflected on our concept aims to further produce the next round of jobs. Note that throughout the whole process, research was conducted and constantly changing our design guidelines. 
+The team’s design process based itself in an Agile framework, specifically how Mark Layton, Steven Ostermiller and Dean Kynaston in _Agile Project Management for Dummies_ (2020) explains it.  In line with the 2-week stand-ups (a sort of Scrum Sprint as Rehkopf describes in 2020), our team used an Agile methodology where constant iteration was encouraged within a timely manor. Every two weeks, goals were set for individual roles, and every week we had a discussion surrounding the progress of that job and if there were any questions or changes within the concept development. After the 2 weeks, the team reflected on our concept aims to further produce the next round of jobs. We based our process to include the three neccessities for Agile project management - Unfettered Transparency; Frequent Inspection; and Immediate Adaption (Layton et al, 2020: p.14).
 
-GRAPH HERE
+Note that throughout the whole process, research was conducted and constantly changing our design guidelines - this was an important factor for our team as we wanted to constantly be researching and developing possible soutions within the problem space to guide us to a more in-depth project. The below graph is an indicator of the sprints and the agile framework we used. Note that 'launch' in our case was more to do with project goals and a discussion with the teaching team.
 
+![image](https://github.com/UQdeco3500/GonePhishing/assets/88116501/61a21d51-4d63-4fd1-876c-449022fde784)
+
+Graph sourced from Slawek-Polczynska, 2020.
 ## Overall Project Summary
 
 ### Starting Problem Domain
@@ -86,3 +89,9 @@ Georgie Lubberink​ - Overall oversight of Website Functionality and in charge 
 Shideh Shasti​ - UX/UI Designer and Exhibition 'vibe'
 
 ## References
+
+Layton, M. C., Ostermiller, S. J., & Kynaston, D. J. (2020). _Agile project management for dummies_. John Wiley & Sons, Incorporated.
+
+Rehkopf, Max. (2020). _Scrum sprints_ in Atlassian Software Development. https://www.atlassian.com/agile/scrum/sprints
+
+Slawek-Polczynska, Alina. (2020). _Is Agile always the best solution for software development projects?_ in SolDevelo. https://soldevelo.com/blog/is-agile-always-the-best-solution-for-software-development-projects/
