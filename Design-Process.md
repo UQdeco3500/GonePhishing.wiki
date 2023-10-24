@@ -59,8 +59,6 @@ LINK HERE
 
 ## Conference Poster & Promotional Material
 
-[Team Charter](https://1drv.ms/w/s!AqAd0Kv1AQpzgu5fsEtEZY6n44P78w?e=K7dzV1)
-
 [Exhibition Pamphlet](https://1drv.ms/b/s!AqAd0Kv1AQpzgu9zmuuuKyMFRzfs2A?e=xKhfAV)
 
 [Exhibition Poster](https://1drv.ms/b/s!AqAd0Kv1AQpzgvEEuwxZBjHA2h957w?e=zHm3hX)
@@ -87,6 +85,8 @@ Luke Cronin​ - Videographer and in charge of 'Email Phishing' Functionality
 Georgie Lubberink​ - Overall oversight of Website Functionality and in charge of 'Pond' functionality
 
 Shideh Shasti​ - UX/UI Designer and Exhibition 'vibe'
+
+[Team Charter](https://1drv.ms/w/s!AqAd0Kv1AQpzgu5fsEtEZY6n44P78w?e=K7dzV1)
 
 ## References
 
