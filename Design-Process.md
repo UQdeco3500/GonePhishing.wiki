@@ -59,13 +59,13 @@ LINK HERE
 
 ## Conference Poster & Promotional Material
 
-LINK HERE
+[Team Charter](https://1drv.ms/w/s!AqAd0Kv1AQpzgu5fsEtEZY6n44P78w?e=K7dzV1)
 
-Exhibition Pamphlet:
+[Exhibition Pamphlet](https://1drv.ms/b/s!AqAd0Kv1AQpzgu9zmuuuKyMFRzfs2A?e=xKhfAV)
 
-Exhibition Poster:
+[Exhibition Poster](https://1drv.ms/b/s!AqAd0Kv1AQpzgvEEuwxZBjHA2h957w?e=zHm3hX)
 
-Project Video:
+[Project Video](https://1drv.ms/v/s!AqAd0Kv1AQpzgvECr78q9Gn8S6ZOUw?e=ejhsXI)
 
 Exibition Photo:
 
