@@ -72,6 +72,7 @@ Time was a big limitation on this project. With little time after deciding our c
 * Research and develop a collaborating tool in the creation of phishing attempts
 * Introduce other forms of phishing, like mobile, social apps, etc, rather than just emails. 
 * Evaluate the prototype through long-periods of time to gain a greater understanding of the applications success
+* Introduce a greater connection to the 'learning' page and 'pond' page by incorporating personalised statistics for users so that they can improve on certain types of phishes (e.g. AUSPost, Linkt Tolls etc), and incorporate a revision or further learning expereince to increase their knowledge in this area.  
 
 ## Roles and Responsibilities
 
