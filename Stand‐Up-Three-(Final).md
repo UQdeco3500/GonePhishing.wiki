@@ -31,9 +31,11 @@ The learning page consists of an initial page to display all the levels and the 
 For each lesson, the user can gain points by completing them and progress to future levels, these points will contribute to the users total score.
 
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88122541/bf5381e8-e37d-4e4f-9d62-3b3aabc4e271)
+
 When selecting a level that is completed or locked, a message will display, prompting the user to complete the current lesson.
 
 When selecting the current lesson, the user is taken to the quiz page. Here the user can complete a test to asses their knowledge. If the user selects the correct answer they get feedback congratulating them. If the user selects the incorrect answer they are shown the correct answer. From here the user progresses to the next question and the process is repeated until the lesson is complete.
+
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88122541/3e3c77f2-a3a8-4b24-8b23-fbf217c73935)
 
 
