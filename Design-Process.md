@@ -63,6 +63,7 @@ The final prototype was then created with the concept development, target audien
 [Exhibition Poster](https://1drv.ms/b/s!AqAd0Kv1AQpzgvEEuwxZBjHA2h957w?e=zHm3hX)
 
 [Project Video](https://1drv.ms/v/s!AqAd0Kv1AQpzgvEhC586UQbAVTqnxQ?e=rSD1pJ)
+The purpose of the project video was to serve as a functionality overview and give the audience an insight into the final prototype and what functionality/actions are possible using the prototype.
 
 ## Future Directions
 Time was a big limitation on this project. With little time after deciding our concept to researching further, research was stopped towards the end of the project to focus on other things like documentation and exhibition materials. As a result, the evaluation of prototypes were conducted close to the exhibition day and therefore the prototype could not be changed to reflect the testing results. However, the team has listed the future direction for the prototype below:
