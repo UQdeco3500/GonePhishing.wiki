@@ -23,7 +23,7 @@ To understand how we created this concept, the team began by undertaking **resea
 
 ### Target Audience
 
-After gaining a better understanding of what was important in our problem domain, the team decided to choose a target audience based on research. Importantly, research shows that young adult’s susceptibility to phishing emails decreased over time after being exposed and introduced to different phishing techniques (). On the other hand, older demographics did not have an increase in susceptibility, suggesting that increasing awareness within older demographics would be likely less effective. As a result, the team decided to focus on young adults (18-25 years old) who are actively involved in social and online spaces. More specifically, **our concept is aimed at young adults that study at the University of Queensland (UQ) and have the ability to visit the St Lucia campus**. This was done due to our want to further research and develop a social and mobile technology within our problem domain.
+After gaining a better understanding of what was important in our problem domain, the team decided to choose a target audience based on research. Importantly, research shows that young adult’s susceptibility to phishing emails decreased over time after being exposed and introduced to different phishing techniques (Lin et al., 2019). On the other hand, older demographics did not have an increase in susceptibility, suggesting that increasing awareness within older demographics would be likely less effective. As a result, the team decided to focus on young adults (18-25 years old) who are actively involved in social and online spaces. More specifically, **our concept is aimed at young adults that study at the University of Queensland (UQ) and have the ability to visit the St Lucia campus**. This was done due to our want to further research and develop a social and mobile technology within our problem domain.
 
 ### Final Concept Statement
 We ended up with the following concept statement:
@@ -93,3 +93,5 @@ Layton, M. C., Ostermiller, S. J., & Kynaston, D. J. (2020). _Agile project mana
 Rehkopf, Max. (2020). _Scrum sprints_ in Atlassian Software Development. https://www.atlassian.com/agile/scrum/sprints
 
 Slawek-Polczynska, Alina. (2020). _Is Agile always the best solution for software development projects?_ in SolDevelo. https://soldevelo.com/blog/is-agile-always-the-best-solution-for-software-development-projects/
+
+Lin, T., Capecci, D., Ellis, D., Rocha, H., Dommaraju, S., Oliveira, D., & Ebner, N. (2019). Susceptibility to Spear-Phishing Emails. ACM Transactions on Computer-Human Interaction, 26(5), 1–28. https://doi.org/10.1145/3336141​
