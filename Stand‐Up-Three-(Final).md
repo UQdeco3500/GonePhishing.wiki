@@ -27,6 +27,9 @@ Reflecting on the usability testing for prototype 2, there was a clear improveme
 
 ## Website Functionality and Testing
 
+The learning page consists of an initial page to display all the levels and the individual lessons within each level. As can be seen below, level 2 is the correct level, with one being done, one in progress and one locked. Users must progress through each lessons and then each level to progress. 
+For each lesson, the user can gain points by completing them and progress to future levels. These points will contribute to the users total score.
+
 ## Evaluation of Prototype
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88116501/7a1cfa69-a0b9-43e9-834e-b116038540cf)
 
