@@ -33,7 +33,14 @@ The login page has the logo for our app and is a basic login page where the user
 The home page is scrollable and shows a snapshot of recent users that have been phished, the current learning level the user is on and the top phisher from their connections. Each component has a button which links to other pages within the app. Within the app, there is also a bottom nav bar to help users navigate through the app and a header to display which page they are currently on. \
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/63ee4b22-eb67-45bb-9def-a2d326a72ff3)
 
+The 'phish' page is where users can go to 'ponds' at specific locations. The app will let users have access to specific ponds based on their current location, and they are also able to see which user is the 'Top Phisher' in their area.
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/e6faa55f-2773-4b98-bdf3-89daac830315)
+Once at the pond, they can either release a 'phish' based on their level, or try to catch out other user's phish. Users will gain points for how long their phish remains in the pond undetected, while they will also gain points for correctly guessing if what they caught was a phish or a real message. 
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/42faca5c-6da4-4588-b1d8-2b612494e80e)
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/e936a200-d908-40b8-91fd-fdb834a9d452)
 
+There is also a simple leader board page which shows all the users in an area with the top scores. Currently, the leader board only displays scores, but it has potential to be used more dynamically in the app's future (such as options to have leader boards with teams and/or other measures which is not just overall score).
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/2d475259-8235-4a5d-ae55-9a232beff225)
 
 The learning page consists of an initial page to display all the levels and the individual lessons within each level. As can be seen below, level 2 is the correct level, with one being done, one in progress and one locked. Users must progress through each lessons and then each level to progress. 
 For each lesson, the user can gain points by completing them and progress to future levels, these points will contribute to the users total score.
@@ -51,6 +58,8 @@ The send phish page consists of a page where users can select which type of phis
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88018796/efed8528-6e66-4278-8798-3776302cade4)
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88018796/813dbf06-9bf0-40b6-a2df-3fd884655ae1)
 
+Lastly, there is an example profile page for a user, which features a profile picture, a username and some basic statistics of their performance within the app. While it also has limited functionality, it would be a useful tool for future iterations to update and is an important aspect of our implementation.
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/81e682da-4a51-4e76-9e08-153cef197173)
 
 ## Evaluation of Prototype
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88116501/7a1cfa69-a0b9-43e9-834e-b116038540cf)
