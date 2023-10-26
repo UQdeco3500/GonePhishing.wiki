@@ -27,6 +27,14 @@ Reflecting on the usability testing for prototype 2, there was a clear improveme
 
 ## Website Functionality and Testing
 
+The login page has the logo for our app and is a basic login page where the user can put in their username and password. Currently, the only functionality from this page is to press the login button to then access the other pages in our application.
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/8fa58514-909f-4335-826d-5994a31f55b4)
+
+The home page is scrollable and shows a snapshot of recent users that have been phished, the current learning level the user is on and the top phisher from their connections. Each component has a button which links to other pages within the app. Within the app, there is also a bottom nav bar to help users navigate through the app and a header to display which page they are currently on. \
+![image](https://github.com/UQdeco3500/GonePhishing/assets/141209207/63ee4b22-eb67-45bb-9def-a2d326a72ff3)
+
+
+
 The learning page consists of an initial page to display all the levels and the individual lessons within each level. As can be seen below, level 2 is the correct level, with one being done, one in progress and one locked. Users must progress through each lessons and then each level to progress. 
 For each lesson, the user can gain points by completing them and progress to future levels, these points will contribute to the users total score.
 
