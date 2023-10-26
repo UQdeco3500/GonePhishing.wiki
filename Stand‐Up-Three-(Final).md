@@ -38,6 +38,7 @@ When selecting the current lesson, the user is taken to the quiz page. Here the 
 
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88122541/3e3c77f2-a3a8-4b24-8b23-fbf217c73935)
 
+The send phish page consists of a page where users can select which type of phish they want to send via email (easy, medium or hard) and it gets sent to a specified address in the back end code. Users are also able to attach a phishing attempt to the email. It is worth noting that the sending email functionality only works on the live server http page (webhost) and does not work on the localhost/html version. This is because it uses POST html methods which need http access. 
 
 ## Evaluation of Prototype
 ![image](https://github.com/UQdeco3500/GonePhishing/assets/88116501/7a1cfa69-a0b9-43e9-834e-b116038540cf)
