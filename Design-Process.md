@@ -12,7 +12,7 @@ Graph sourced from Slawek-Polczynska, 2020.
 ## Overall Project Summary
 
 ### Starting Problem Domain
-The ‘Gone Phishin’ team used the following problem domain as a base to further research, develop and prototype our product:
+The ‘Gone Phishing’ team used the following problem domain as a base to further research, develop and prototype our product:
 
 _Educating and creating a greater awareness and understanding around online phishing scams to decrease users’ susceptibility to being phished._
 
@@ -59,8 +59,10 @@ The final prototype was then created with the concept development, target audien
 ## Conference Poster & Promotional Material
 
 [Exhibition Pamphlet](https://1drv.ms/b/s!AqAd0Kv1AQpzgu9zmuuuKyMFRzfs2A?e=xKhfAV)
+The purpose of the Exhibition pamphlet was to have a little handout that our audience could take away with them that communicated our brand and concept efficiently and effectively. This was made with the branding elements of the How to Catch a Phish platform to connect everything together.
 
 [Exhibition Poster](https://1drv.ms/b/s!AqAd0Kv1AQpzgvEEuwxZBjHA2h957w?e=zHm3hX)
+The purpose of the Exhibition poster was to have a large and central visualisation of our finalised concept that our audience could look and read through before or after the project pitch to gain summarised insight. This was also made with the branding elements of the How to Catch a Phish platform to connect everything together and create a cohesive design element.
 
 [Project Video](https://1drv.ms/v/s!AqAd0Kv1AQpzgvEhC586UQbAVTqnxQ?e=rSD1pJ)
 The purpose of the project video was to serve as a functionality overview and give the audience an insight into the final prototype and what functionality/actions are possible using the prototype.
